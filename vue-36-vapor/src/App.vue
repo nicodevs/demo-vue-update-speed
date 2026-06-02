@@ -55,7 +55,7 @@ const updateOne = () => measure(() => {
 }
 .cell {
   aspect-ratio: 1;
-  background: green;
+  background: #ead9a2;
   text-align: center;
 }
 .cell.red {
